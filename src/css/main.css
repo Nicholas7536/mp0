@@ -1,1 +1,21 @@
-/* Your CSS here. */
+﻿.centered-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 600px; 
+  height: 400px;
+  margin: 40px auto; 
+  padding: 40px;
+  background-color: #f9f6f0;
+}
+.profile-image {
+  width: 150px;
+  height: 150px;
+}
+a {
+  text-decoration: none;
+  color: blue;
+}
+.bio {
+  text-align: left;
+}
